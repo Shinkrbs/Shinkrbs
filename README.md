@@ -1,60 +1,66 @@
 ![Picture](images/Kerby-Saiyan.gif)
 
-# Hi, I'm <strong>Shn Kerby Dolamos! <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWJhZW50bWQ4dDMzOHJtaGhocjFldXhnNGNjYWNsYThmOGZkNW84byZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/aQuMoDDzHv4AivLPNn/giphy.gif" width="70px" height="30px">
+# Hi, I'm <strong>Shn Kerby Dolamos</strong> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWJhZW50bWQ4dDMzOHJtaGhocjFldXhnNGNjYWNsYThmOGZkNW84byZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/aQuMoDDzHv4AivLPNn/giphy.gif" alt="Waving hand animation" width="70px" height="30px">
 
-Aspiring Software Developer with a strong interest in Object Oriented Programming and a Junior Student at Visayas State University.
+Full-stack web developer and senior at Visayas State University. I build web applications, backend services, and data pipelines with TypeScript, Next.js, and Python.
 
+- **Web & Frontend:** Build responsive interfaces and component systems with Next.js (App Router), React, TypeScript, Tailwind CSS, and Radix UI / shadcn/ui.
+- **Backend & Databases:** Design layered APIs, authentication, and schemas using PostgreSQL, Drizzle ORM, Better Auth, and Supabase.
+- **Current Projects/Organizations:** Frontend Lead @ Veris, Developing kuta.
+- **Design:** Create UI/UX layouts, graphics, and illustrations with Figma and Photoshop.
 
-- 📘 Currently a Third Year Student at Visayas State University
-- 🎨 I am passionate about UI/UX Design and Frontend Development
-- 🖼️ I have experience with Graphic Design and Illustration
-- 📝 Currently a project frontend lead of project atlas
-- ❓ Planning/Drafting project coins 
-- 🏫 Currently learning about laravel and exploring more about React
+<h1><i>Skills</i> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDM5YWd0bXR2d3M4dWRuejRucnVkNmI3NG41YzhuZzc5em5rODdkZCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/L4iHzbgg0Guo5qs5LQ/giphy.gif" alt="Skills animation" width="50px" height="50px" /></h1>
 
-<h1><i>Skills</i> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDM5YWd0bXR2d3M4dWRuejRucnVkNmI3NG41YzhuZzc5em5rODdkZCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/L4iHzbgg0Guo5qs5LQ/giphy.gif"width="50px" height="50px"/> </h1>
 
 <div align="center">
-<img width="40px" height="40px" src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=ts"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=py"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=java"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=cpp"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=cs"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=php"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=nodejs"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=express"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=mysql"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=postgres"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=git"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vscode" />
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=figma"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=supabase"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=laravel"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=photoshop"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=html"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=css"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=tailwind"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=react"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vercel"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=net"/>
-      <img width="40px" height="40px" src="https://skillicons.dev/icons?i=next"/>
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=py" alt="Python" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=java" alt="Java" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=cpp" alt="C++" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=cs" alt="C#" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=php" alt="PHP" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=html" alt="HTML" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=css" alt="CSS" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=react" alt="React" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=next" alt="Next.js" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vite" alt="Vite" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=threejs" alt="Three.js" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=express" alt="Express" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=net" alt=".NET" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=supabase" alt="Supabase" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=redis" alt="Redis" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=bun" alt="Bun" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vitest" alt="Vitest" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=git" alt="Git" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vercel" alt="Vercel" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=figma" alt="Figma" />
+  <img width="40px" height="40px" src="https://skillicons.dev/icons?i=photoshop" alt="Photoshop" />
 </div>
 
-<h1><i>Github Stats</i><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJkOHQ4N2Vtb3loMWU5N3doOWcyaXE5cG14bjlqNTNmaTdxNnFhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/O74VEiwlTpmuXH1vFW/giphy.gif"width="50px" height="50px"/> </h1> 
+<h1><i>GitHub Stats</i> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJkOHQ4N2Vtb3loMWU5N3doOWcyaXE5cG14bjlqNTNmaTdxNnFhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/O74VEiwlTpmuXH1vFW/giphy.gif" alt="Stats animation" width="50px" height="50px" /></h1>
 <div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShinKrbs&show_icons=true&theme=dark&rank_icon=github&hide=stars,issues"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shinkrbs&show_icons=true&theme=dark"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShinKrbs&show_icons=true&theme=dark&rank_icon=github&hide=stars,issues" alt="GitHub stats" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shinkrbs&show_icons=true&theme=dark" alt="Top languages" />
 </div>
 
 <h1 align="left">
-  <i>Connect with me </i>
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJkOHQ4N2Vtb3loMWU5N3doOWcyaXE5cG14bjlqNTNmaTdxNnFhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/vS8deMiryn69PFGwJQ/giphy.gif" width="20px">
+  <i>Connect with me</i>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJkOHQ4N2Vtb3loMWU5N3doOWcyaXE5cG14bjlqNTNmaTdxNnFhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/vS8deMiryn69PFGwJQ/giphy.gif" alt="Connect animation" width="20px">
 </h1>
 
 <p align="center">
   <a href="https://www.facebook.com/kryoo12/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" alt="Facebook"  width="40" height="40">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" alt="Facebook" width="40" height="40">
   </a>
   <a href="https://www.instagram.com/shn.krbs/">
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="40" height="40">
@@ -67,7 +73,7 @@ Aspiring Software Developer with a strong interest in Object Oriented Programmin
   </a>
 </p>
 
-Feel free to connect with me on any of these platforms! Always looking forwared with future collaborations!
+Connect on any of these platforms. Open to collaboration and new projects.
 
 ---
 
