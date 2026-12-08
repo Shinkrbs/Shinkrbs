@@ -6,7 +6,7 @@ Full-stack web developer and senior at Visayas State University. I build web app
 
 - **Web & Frontend:** Build responsive interfaces and component systems with Next.js (App Router), React, TypeScript, Tailwind CSS, and Radix UI / shadcn/ui.
 - **Backend & Databases:** Design layered APIs, authentication, and schemas using PostgreSQL, Drizzle ORM, Better Auth, and Supabase.
-- **Current Projects/Organizations:** Frontend Lead @ Veris, Developing kuta.
+- **Current Projects/Organizations:** Frontend Lead @ Veris, Currently working on Thesis.
 - **Design:** Create UI/UX layouts, graphics, and illustrations with Figma and Photoshop.
 
 <h1><i>Skills</i> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDM5YWd0bXR2d3M4dWRuejRucnVkNmI3NG41YzhuZzc5em5rODdkZCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/L4iHzbgg0Guo5qs5LQ/giphy.gif" alt="Skills animation" width="50px" height="50px" /></h1>
