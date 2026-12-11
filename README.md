@@ -50,7 +50,7 @@ Full-stack web developer and senior at Visayas State University. I build web app
 <h1><i>GitHub Stats</i> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzJkOHQ4N2Vtb3loMWU5N3doOWcyaXE5cG14bjlqNTNmaTdxNnFhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/O74VEiwlTpmuXH1vFW/giphy.gif" alt="Stats animation" width="50px" height="50px" /></h1>
 <div align="center">
     <img height="180em" src="https://github-stats-extended.vercel.app/api?username=ShinKrbs&show_icons=true&theme=dracula&rank_icon=github&hide=stars,issues" alt="GitHub stats" />
-    <img height="180em" src="https://github-stats-extended.vercel.app/api/wakatime?username=ShinKrbs&theme=dracula" alt="WakaTime stats" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shinkrbs&show_icons=true&theme=dracula" alt="Top languages" />
 </div>
 
 <h1 align="left">
